@@ -24,11 +24,11 @@
   <div id="loading">
     <div class="t">防災識安所：避難所規劃</div>
     <div class="bar"><div class="fill" id="fill"></div></div>
-    <div class="hint">載入中…手機請橫向使用</div>
+    <div class="hint">載入中…平板請橫向使用</div>
   </div>
   <div id="error"></div>
   <script>
-    // 全畫面自適應：畫布永遠填滿瀏覽器視窗，手機、平板、電腦皆適用
+    // 全畫面自適應：畫布永遠填滿瀏覽器視窗，平板、電腦皆適用
     var canvas = document.querySelector("#unity-canvas");
     var config = {
       dataUrl: "Build/WebGL.data.unityweb",
@@ -43,7 +43,7 @@
         if (type === "error") { var e = document.getElementById("error"); e.textContent = msg; e.style.display = "block"; }
       },
     };
-    // 高解析度手機上限制像素比，避免畫面過重
+    // 高解析度裝置上限制像素比，避免畫面過重
     config.devicePixelRatio = Math.min(window.devicePixelRatio || 1, 2);
 
     var script = document.createElement("script");
