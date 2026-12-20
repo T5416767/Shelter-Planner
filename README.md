@@ -1,5 +1,6 @@
 # Shelter-Planner
-防災識安所：避難所規劃
+「防災新識界」
+(原名：防災識安所：避難所規劃)
 
 An interactive digital project that digitizes the disaster shelter planning course for Disaster Prevention Specialists, designed to serve as supplementary digital learning material for their training courses.
 
